@@ -1,0 +1,20 @@
+model User {
+  id String @id @default(cuid())
+
+  name String
+
+  email String @unique
+
+  password String
+
+  phone String @unique
+
+  image String?
+
+  role Role @default(USER)
+
+  gender Gender @default(MALE)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
